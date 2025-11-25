@@ -1,0 +1,22 @@
+print("----- STUDENT MARKS CALCULATOR -----")
+
+subjects = int(input("Enter number of subjects: "))
+total = 0
+
+for i in range(subjects):
+    marks = float(input(f"Enter marks for subject {i+1}: "))
+    total += marks
+
+percentage = (total / (subjects * 100)) * 100
+
+print("\nTotal Marks:", total)
+print("Percentage:", round(percentage, 2))
+
+if percentage >= 90:
+    print("Grade: A")
+elif percentage >= 75:
+    print("Grade: B")
+elif percentage >= 60:
+    print("Grade: C")
+else:
+    print("Grade: D")
